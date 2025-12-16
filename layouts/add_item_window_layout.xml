@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+
+  <object class="GtkApplicationWindow" id="sub_window">
+    <property name="title">Add Item</property>
+    <property name="default-width">450</property>
+
+    <child>
+      <object class="GtkBox">
+        <property name="orientation">vertical</property>
+        <style>
+          <class name="main" />
+        </style>
+
+        <child>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="margin-bottom">20</property>
+            <style>
+              <class name="group-widget" />
+            </style>
+
+            <child>
+              <object class="GtkLabel">
+                <property name="label">Title</property>
+                <property name="halign">start</property>
+                <style>
+                  <class name="label" />
+                </style>
+              </object>
+            </child>
+
+            <child>
+              <object class="GtkEntry" id="title">
+                <style>
+                  <class name="widget" />
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+
+        <child>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="margin-bottom">20</property>
+            <style>
+              <class name="group-widget" />
+            </style>
+
+            <child>
+              <object class="GtkLabel">
+                <property name="label">Description</property>
+                <property name="halign">start</property>
+                <style>
+                  <class name="label" />
+                </style>
+              </object>
+            </child>
+
+            <child>
+              <object class="GtkScrolledWindow">
+                <property name="min-content-height">80</property>
+                <property name="vexpand">1</property>
+                <child>
+                  <object class="GtkTextView" id="description">
+                    <style>
+                      <class name="widget" />
+                    </style>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+
+        <child>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="margin-bottom">20</property>
+            <style>
+              <class name="group-widget" />
+            </style>
+
+            <child>
+              <object class="GtkLabel">
+                <property name="label">Priority</property>
+                <property name="halign">start</property>
+                <style>
+                  <class name="label" />
+                </style>
+              </object>
+            </child>
+
+            <child>
+              <object class="GtkDropDown" id="priority">
+                <style>
+                  <class name="widget" />
+                </style>
+                <property name="model">
+                  <object class="GtkStringList" id="string_list">
+                    <items>
+                      <item></item>
+                      <item>High</item>
+                      <item>Medium</item>
+                      <item>Low</item>
+                    </items>
+                  </object>
+                </property>
+              </object>
+            </child>
+          </object>
+        </child>
+
+        <child>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="margin-bottom">20</property>
+            <style>
+              <class name="group-widget" />
+            </style>
+
+            <child>
+              <object class="GtkLabel">
+                <property name="label">Due Date</property>
+                <property name="halign">start</property>
+                <style>
+                  <class name="label" />
+                </style>
+              </object>
+            </child>
+
+            <child>
+              <object class="GtkCalendar" id="due_date">
+                <style>
+                  <class name="widget" />
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+
+        <child>
+          <object class="GtkButton" id="save_button">
+            <property name="label">Save</property>
+            <style>
+              <class name="save-button" />
+            </style>
+          </object>
+        </child>
+
+      </object>
+    </child>
+  </object>
+</interface>

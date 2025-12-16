@@ -1,0 +1,8 @@
+[package]
+name = "gtk-todo-app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk4 = "0.10.1"
+rusqlite = "0.37.0"

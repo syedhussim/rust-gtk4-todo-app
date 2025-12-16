@@ -1,0 +1,98 @@
+.main {
+    background-color: #f6f4fc;
+    padding: 10px;
+}
+
+.app-title {
+    color: #2d235d;
+    font-size: 22px;
+    font-weight: 700;
+    padding:15px 0px;
+}
+
+.group-heading {
+    color: #2d235d;
+    padding:7px 0px;
+    font-weight: 800;
+    font-size: 13px;
+    text-transform: uppercase;
+    border-radius: 25px;
+    margin:10px 0px;
+
+}
+.item {
+    margin-bottom: 3px;
+    padding:15px 10px;
+    border-radius: 6px;
+    background-color: #fff;
+}
+.item:hover {
+    background-color: #e2dafb;
+}
+.item .title {
+    color:#2d235d;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+.item .description {
+    color:#80779c;
+    font-weight: 400;
+}
+.item .priority-0 {
+    border-radius: 100%;
+    background-color: red;
+    font-size: 0px;
+}
+.item .priority-1 {
+    border-radius: 100%;
+    background-color: orange;
+    font-size: 0px;
+}
+.item .priority-2 {
+    border-radius: 100%;
+    background-color: lightgreen;
+    font-size: 0px;
+}
+
+.add-button {
+    background: #3f3370;
+    border-radius: 100%;
+    color:#fff;
+    font-size: 30px;
+    font-weight: 200;
+}
+
+.save-button {
+    background: #3f3370;
+    color:#fff;
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding:10px 0px;
+}
+
+.widget {
+    background: #e8e4f8;
+    border:0px;
+    border-radius: 4px;
+    color:#2d235d;
+    padding: 5px;
+}
+.widget button {
+    background: #e8e4f8;
+    color:#2d235d;
+    border: 0px;
+}
+
+.label {
+    color:#2d235d;
+    font-weight: 800;
+    padding-bottom: 5px;
+}
+
+.group-widget {
+    background-color: #fff;
+    border-radius: 6px;
+    padding:15px 10px;
+}
